@@ -1,0 +1,11 @@
+<resources>
+    <string name="settings_title">الإعدادات</string>
+    <string name="action_back">رجوع</string>
+    <string name="backup_heading">النسخ الاحتياطي</string>
+    <string name="last_backup">آخر نسخة احتياطية: %1$s</string>
+    <string name="last_backup_never">أبدًا</string>
+    <string name="backup_now">انسخ احتياطيًا الآن</string>
+    <string name="backup_running">جارٍ النسخ...</string>
+    <string name="backup_weekly">نسخ احتياطي كل أسبوع</string>
+    <string name="backup_note">تُحفظ أحدث ثلاث نسخ احتياطية في التخزين الخاص بالتطبيق.</string>
+</resources>

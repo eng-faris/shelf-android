@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    The same rule for Android 11 (API 30) and older, which read this file instead.
+-->
+<full-backup-content>
+    <exclude domain="file" path="backups" />
+</full-backup-content>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Rules for Android 12 (API 31) and newer.
+    Everything the app stores is backed up by default, except cache and no-backup folders.
+    The JSON backups of Chapter 17 are a copy of what the database already holds, so they are
+    kept out of the cloud backup. They still move with the user when a phone is replaced by cable.
+-->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="file" path="backups" />
+    </cloud-backup>
+</data-extraction-rules>
